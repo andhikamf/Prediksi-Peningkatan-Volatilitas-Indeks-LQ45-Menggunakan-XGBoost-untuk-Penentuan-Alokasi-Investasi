@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+scikit-learn
+xgboost
+shap
+ta
+yfinance
+matplotlib
+seaborn
+joblib
+pyarrow
+jupyter
